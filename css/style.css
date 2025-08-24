@@ -1,0 +1,97 @@
+* {
+    margin:0;
+    padding:0;
+    font-family: 'Fira Code', 'Courier New', Courier, monospace;
+}
+
+body {
+    background: url(../img/bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;    
+    background-position: center;     
+    background-attachment: fixed;    
+}   
+
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    opacity: 80%;
+    height:10vh;
+    background-color: black;
+    color: white;
+    padding:10px;
+
+    form {
+        background-color: white;
+        padding: 5px;
+        border-radius: 10px;
+
+        input {
+            border-radius: 5px;
+        }
+    }
+
+    nav {
+        display: flex;
+        justify-content: flex-end;
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-direction: row;
+            gap:10px;
+        }
+    }
+    
+}
+
+.flexbox-row    {
+    display: flex;
+    flex-direction: row;
+}
+
+aside {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+    opacity: 80%;
+    color:white;
+    height: 80vh;
+    width:15vw;
+    margin-left: 5vh;
+    border-radius: 20px;
+    
+
+    ul {
+        list-style: none;
+    }
+}
+
+main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+    opacity: 80%;
+    color:white;
+    min-height: 80vh;
+    height: fit-content;
+    width:77vw;
+    margin-left: 5vh;
+    border-radius: 20px;
+
+    #catalogo {
+        padding:60px;
+        display: flex;
+        flex-flow: row wrap;
+        gap: 100px;
+
+        div {
+            max-width: 150px;
+
+        }
+    }
+}

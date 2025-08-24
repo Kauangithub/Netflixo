@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favoritos</title>
+    <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../css/style.css">
+
+    <style>
+        main {
+            display: flex;
+            justify-content: center;
+
+            form {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html"><img src="../img/logo.png" style="width: 50px; height: 50px;" alt="Logo"></a>
+
+        <form>
+            <input type="search">
+            <input type="button" value="Procurar">
+        </form>
+        <nav>
+            <ul>
+                <a href="../index.html">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" height="28px" viewBox="0 -960 960 960" width="28px"
+                            fill="#e3e3e3">
+                            <title>Início</title>
+                            <path
+                                d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z" />
+                        </svg></li>
+                </a>
+                <a href="loja.html">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" height="28px" viewBox="0 -960 960 960" width="28px"
+                            fill="#e3e3e3">
+                            <title>Loja</title>
+                            <path
+                                d="M160-720v-80h640v80H160Zm0 560v-240h-40v-80l40-200h640l40 200v80h-40v240h-80v-240H560v240H160Zm80-80h240v-160H240v160Zm-38-240h556-556Zm0 0h556l-24-120H226l-24 120Z" />
+                        </svg></li>
+                </a>
+                <a href="favoritos.html">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" height="28px" viewBox="0 -960 960 960" width="28px"
+                            fill="#e3e3e3">
+                            <title>Favoritos</title>
+                            <path
+                                d="M160-80v-560q0-33 23.5-56.5T240-720h320q33 0 56.5 23.5T640-640v560L400-200 160-80Zm80-121 160-86 160 86v-439H240v439Zm480-39v-560H280v-80h440q33 0 56.5 23.5T800-800v560h-80ZM240-640h320-320Z" />
+                        </svg> </li>
+                </a>
+                <a href="conta.html">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" height="28px" viewBox="0 -960 960 960" width="28px"
+                            fill="#e3e3e3">
+                            <title>Conta</title>
+                            <path
+                                d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm246-164q-59 0-99.5-40.5T340-580q0-59 40.5-99.5T480-720q59 0 99.5 40.5T620-580q0 59-40.5 99.5T480-440Zm0 360q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q53 0 100-15.5t86-44.5q-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160Zm0-360q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm0-60Zm0 360Z" />
+                        </svg></li>
+                </a>
+            </ul>
+        </nav>
+    </header>
+
+
+    <br>
+    <br>
+    <div class="flexbox-row">
+        <aside>
+            <br>
+            <h1>Gêneros</h1>
+            <br>
+            <ul>
+                <li>Ação</li>
+                <li>Aventura</li>
+                <li>Comédia</li>
+                <li>Drama</li>
+                <li>Guerra</li>
+                <li>Romance</li>
+                <li>Suspense</li>
+                <li>Terror</li>
+            </ul>
+
+
+        </aside>
+        <main>
+            <h2>Minhas Listas de Favoritos</h2>
+            <form id="form-lista">
+                <input type="text" id="nomeLista" placeholder="Nome da Lista" required>
+                <button type="submit">Criar Lista</button>
+            </form>
+
+            <section id="listas"></section>
+        </main>
+
+    </div>
+</body>
+<script src="../script.js"></script>
+
+</html>

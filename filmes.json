@@ -1,0 +1,27 @@
+{
+  "filmes": [
+    {
+      "id": 1,
+      "titulo": "Vingadores: Ultimato",
+      "genero": "Ação",
+      "ano": 2019
+    },
+    {
+      "id": 2,
+      "titulo": "Interestelar",
+      "genero": "Aventura",
+      "ano": 2014
+    },
+    {
+      "id": 3,
+      "titulo": "Se Beber, Não Case",
+      "genero": "Comédia",
+      "ano": 2009
+    },
+    {
+      "id": 4,
+      "titulo": "A Procura da Felicidade",
+      "genero": "Drama",
+      "ano": 2006
+    }
+]}
